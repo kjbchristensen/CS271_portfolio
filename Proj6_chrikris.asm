@@ -1,8 +1,8 @@
 TITLE Temperature Reading File Corrector     (Proj6_chrikris.asm)
 
-; Author: Kristin Christensen
+; Author: KJ Christensen
 ; Last Modified: 2025-06-05
-; OSU email address: chrikris@oregonstate.edu
+; OSU email address:
 ; Course number/section:   CS271 Section 401
 ; Project Number:  6               Due Date: 2025-06-08
 ; Description: This program takes a file of temperature readings represented by string-formatted integers
